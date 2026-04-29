@@ -1,0 +1,3 @@
+# OMNeT++ large result files (too large for GitHub)
+results/*.vec
+results/*.vci
